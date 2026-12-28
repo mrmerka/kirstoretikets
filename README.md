@@ -19,7 +19,7 @@
 
 • Исходный код: github.com/mrmerka/Pogoda
 
-• Ссылки (необязательно): сайт example.org/pogoda, баг-трекер github.com/mrmerka/Pogoda/issues (если есть)
+• Ссылки (необязательно): сайт: example.org/pogoda, баг-трекер: github.com/mrmerka/Pogoda/issues (если есть)
 
 Прикрепляемые файлы
 
